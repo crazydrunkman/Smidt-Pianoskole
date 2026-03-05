@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth status)",
+      "Bash(GIT_DIR=/Users/espenborresen/Desktop/Smidt-Pianoskole/.git git status)",
+      "Bash(wc -c /Users/espenborresen/Desktop/Smidt-Pianoskole/.git/HEAD)",
+      "Bash(xattr -l /Users/espenborresen/Desktop/Smidt-Pianoskole/.git/HEAD)",
+      "Bash(xattr -l /Users/espenborresen/Desktop/Smidt-Pianoskole/.git)"
+    ]
+  }
+}
